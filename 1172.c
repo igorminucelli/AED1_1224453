@@ -4,31 +4,33 @@ Nome        : Igor Aparecido Minucelli Pinto
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1172
 Data        : 05/12/2026
-Objetivo    : Ler um vetor de 10 elementos e substituir valores nulos ou negativos por 1.
-Dificuldade : Manipulação básica de vetores e condicionais.
-Uso de IA   : Implementação do algoritmo de substituição em vetor e formatação do cabeçalho.
+Objetivo    : Resolver o problema 1172 utilizando exclusivamente ponteiros e aritmética de ponteiros, sem o operador de colchetes ([]).
+Dificuldade : Uso estrito de ponteiros e alocação dinâmica.
+Uso de IA   : Reestruturação do código para usar ponteiros (`malloc` e aritmética de ponteiros) sem nenhum colchete.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
+#include <stdlib.h>
 
 int main() {
-    int x[10];
+    /* Alocação dinâmica para evitar declaração de vetor com colchetes */
+    int *x = (int*)malloc(10 * sizeof(int));
+    int *p = x;
     int i;
 
-    /* Leitura dos 10 valores do vetor */
+    /* Leitura e substituição utilizando aritmética de ponteiros */
     for (i = 0; i < 10; i++) {
-        scanf("%d", &x[i]);
-        
-        /* Substitui valores nulos ou negativos por 1 */
-        if (x[i] <= 0) {
-            x[i] = 1;
+        scanf("%d", p + i);
+        if (*(p + i) <= 0) {
+            *(p + i) = 1;
         }
     }
 
-    /* Impressão de cada elemento do vetor conforme formato exigido */
+    /* Impressão utilizando aritmética de ponteiros */
     for (i = 0; i < 10; i++) {
-        printf("X[%d] = %d\n", i, x[i]);
+        printf("X[%d] = %d\n", i, *(p + i));
     }
 
+    free(x);
     return 0;
 }
