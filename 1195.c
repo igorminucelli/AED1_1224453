@@ -6,7 +6,7 @@ Problema    : https://judge.beecrowd.com/pt/problems/view/1195
 Data        : 05/12/2026
 Objetivo    : Construir uma Árvore Binária de Busca (BST) e realizar os percursos pré-ordem, em-ordem e pós-ordem.
 Dificuldade : Nenhuma
-Uso de IA   : Inclusão do cabeçalho padrão e ajuste no rótulo do percurso infixo para conformidade com o Beecrowd.
+Uso de IA   : Auxílio na estruturação do algoritmo recursivo de reconstrução de árvore.
 -------------------------------------------------------------------------- */
 
 #include <stdio.h>
