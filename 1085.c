@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algoritmo e Estrutura de Dados 2026S1
+Nome        : Igor Aparecido Minucelli Pinto
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1085
+Data        : 06/12/2026
+Objetivo    : Encontrar a menor sequência de palavras conectando um idioma de origem a um de destino, sem repetir letras iniciais consecutivas.
+Dificuldade : Grafos, Caminho Mínimo (Dijkstra modificado com estado de última letra).
+Uso de IA   : Auxílio na estruturação do algoritmo de Dijkstra modificado para o problema 1085.
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
